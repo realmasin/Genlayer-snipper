@@ -1,14 +1,14 @@
+
 .spinner {
    position: relative;
-   width: 15.7px;
-   height: 15.7px;
-   margin: 40px auto 10px;
+   width: 6.7px;
+   height: 6.7px;
+   margin: 40px auto 10px ;
 }
 
-
 .spinner div {
-   animation: spinner-4t3wzl 2.25s infinite backwards;
-   background-color: #d57de4;
+   animation: spinner-4t3wzl 1.875s infinite backwards;
+   background-color: #8b4fd2;
    border-radius: 50%;
    height: 100%;
    position: absolute;
@@ -16,28 +16,28 @@
 }
 
 .spinner div:nth-child(1) {
-   animation-delay: 0.18s;
-   background-color: rgba(213,125,228,0.9);
+   animation-delay: 0.15s;
+   background-color: rgba(139,79,210,0.9);
 }
 
 .spinner div:nth-child(2) {
-   animation-delay: 0.36s;
-   background-color: rgba(213,125,228,0.8);
+   animation-delay: 0.3s;
+   background-color: rgba(139,79,210,0.8);
 }
 
 .spinner div:nth-child(3) {
-   animation-delay: 0.54s;
-   background-color: rgba(213,125,228,0.7);
+   animation-delay: 0.45s;
+   background-color: rgba(139,79,210,0.7);
 }
 
 .spinner div:nth-child(4) {
-   animation-delay: 0.72s;
-   background-color: rgba(213,125,228,0.6);
+   animation-delay: 0.6s;
+   background-color: rgba(139,79,210,0.6);
 }
 
 .spinner div:nth-child(5) {
-   animation-delay: 0.8999999999999999s;
-   background-color: rgba(213,125,228,0.5);
+   animation-delay: 0.75s;
+   background-color: rgba(139,79,210,0.5);
 }
 
 @keyframes spinner-4t3wzl {
